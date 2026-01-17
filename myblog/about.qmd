@@ -1,0 +1,19 @@
+---
+title: "About"
+image: mds-mara.jpeg
+about:
+  template: jolla
+  links:
+    - icon: twitter
+      text: Twitter
+      href: https://twitter.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com
+    - icon: github
+      text: Github
+      href: https://github.com/mara-sanchez1
+
+---
+
+My name is Mara Sanchez and I'm currently enrolled in the Masters of Data Science at UBC!

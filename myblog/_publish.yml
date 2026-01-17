@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: a9a20205-5382-4d1e-a873-83fb6ca164f7
+      url: https://mara-sanchez.quarto.pub/maras-blog

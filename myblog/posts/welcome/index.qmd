@@ -1,0 +1,11 @@
+---
+title: "Welcome To My Blog :]"
+author: "Mara Sanchez"
+date: "2026-01-16"
+categories: [data science, ML, AI]
+---
+
+![](kirby-godin.jpg)
+
+
+**Welcome!** This blog is a place for questions that don’t always have clean answers. I’ll be writing about data science, research, and the messy reality behind “objective” results; including why being wrong is sometimes more interesting than being right. If you’ve ever wondered how data ends up shaping public opinion, policy, or trust, you’re in the right place.

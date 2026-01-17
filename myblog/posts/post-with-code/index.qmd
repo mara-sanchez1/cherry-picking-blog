@@ -1,0 +1,76 @@
+---
+title: "Cherry Picking: Data doesn't lie, but you can lie with data"
+author: "Mara Sanchez"
+date: "2026-01-16"
+categories: [data science, ethics]
+image: "image.png"
+---
+
+# Cherry Picking: Data Doesn't Lie, but You *Can* Lie with Data
+
+![](image.png)
+
+## When Data Always Seems to Agree
+
+Have you ever wondered why so many studies seem to confirm exactly what their authors expected to find? It’s not always because researchers are exceptionally good at predicting outcomes, but because of the way results are filtered to support a preferred conclusion.
+
+For instance, in recent years, vaccine safety has become a popular public debate in the United States. Public figures such as Robert F. Kennedy Jr., the Secretary of the U.S. Department of Health and Human Services, have raised concerns by citing studies that appear to support claims of vaccine-related harm (Gardner, 2026). While these studies are often real and published in reliable journals, they are frequently presented without the full scientific context that contradicts them. The issue here is not fabricated data, it is *selective* data. This practice is better known as **cherry picking**.
+
+## What Is Cherry Picking?
+
+Cherry picking is an (*unfortunately*) common practice in data analytics. Similar to how you would pick the most delicious-looking cherries from a tree, analysts might only select the data points that support their original claims, while ignoring those that contradict them. And, although having the ripest cherries (or most favorable data points) is appealing, it no longer represents the whole tree. 
+
+For example, let’s say a researcher does an experiment to prove a claim. After conducting the experiment, they found that only 30% of the results actually support their claim, while the other 70% contradicts it. A researcher who decided to use cherry picking would only present that 30% of favorable results and call their experiment successful. 
+
+
+## Why Does Cherry Picking Happen?
+
+Most people are aware that cherry picking compromises the integrity of research by misleading the public, so *why does it keep happening?* Often, it comes down to pressure. Researchers are expected to be successful and credible within their fields, and when studies without clear or positive results are labeled as “unimportant,” the temptation to focus only on favorable outcomes becomes stronger (Couzin-Frankel, 2013, p. 68).
+
+This pressure to obtain positive results has created a damaging narrative around negative findings within the scientific community. A 2012 study found that between 1990 and 2007, the percentage of published studies reporting results that supported their hypotheses increased by more than 22%, with positive conclusions accounting for approximately 85% of published papers by 2007. This trend suggests that research may be becoming less innovative, or that results are no longer being reported as objectively as they should be (Fanelli, 2012).
+
+## Why Negative Results Matter
+
+It is also important to consider the implications of not sharing your negative results since both negative and null results help other researchers modify their research plans. In the 19th century, physicists Albert Michelson and Edward Morley ran experiments to detect the motion of the Earth through a substance known as the “aether”, which scientists at the time believed filled all of space. However, after multiple tries, they found no evidence that supported their hypothesis. This null result later played an important role in shaping Albert Einstein’s theory of special relativity, abandoning the idea of aether. This “failed” research by Michelson and Morley led them to win the Nobel Prize in Physics in 1907 for their contributions to modern science.
+
+The pressure to publish positive results in high impact journals often leads scientists to cherry pick their data. However, when negative results are not made publicly available, other groups end up repeating the same or similar experiments. Aside from wasting time, effort and money, it also prevents people from learning previous outcomes and trying different approaches that could help them progress. In 2016, a survey reported that 70% of researchers have tried and failed to reproduce another scientist’s outcomes while performing the same experiment. (Gunn, 2022) 
+
+
+## Bias Before the Data Even Exists
+
+At this point, you might be thinking, *“Sure, cherry picking isn’t the most ethical practice, but researchers aren’t making up data, they’re just focusing on the positive results. So what’s the real harm?”*
+
+Cherry picking isn’t limited to choosing which results to publish. In many cases, it starts long before the analysis begins. By selecting specific participants or experimental conditions that are more likely to confirm a hypothesis, researchers can unintentionally shape the outcome of a study before any results are produced. This early form of selection bias can be just as misleading as selectively reporting data.
+
+In 1998, Andrew Wakefield published a paper in *The Lancet* claiming a link between the MMR vaccine and autism. The study was based on just 12 children, carefully selected to support his hypothesis. Despite its small sample size and flawed methodology, the paper received attention worldwide. This resulted in a massive drop in vaccination rates, and a rise in anti-vaccine movements. In this case, the consequences of selective evidence were no longer theoretical, they were tangible and rapidly spreading.
+
+The Wakefield case also highlights a broader issue with how cherry picking operates in research nowadays. Cherry picking is not only misleading to the public, but also detrimental to research itself. By focusing only on favorable results, researchers can miss important patterns and end up stretching small findings to represent much larger populations, such as linking vaccines to autism based on just 12 children. This bias often begins early in the research process, when participants are chosen because they seem more likely to support a hypothesis. As a result, the credibility of the study is compromised, since these early choices directly shape the outcome (Morse, 2010, p. 1). 
+
+Cases like this demonstrate why researchers have a responsibility to present their full findings, even when the results do not support their original claims. When selective evidence is presented as objective science, public trust is undermined and the consequences can extend far beyond the academic community.
+
+## How to Deal with Cherry Picking
+
+The easiest way to avoid cherry picking is, quite simply, *not to do it*. Cherry picking is rarely accidental; it is a deliberate decision to highlight only the results that support a preferred conclusion. This can be especially tempting after investing significant time and effort into a study, when discovering that the data does not align with expectations can feel frustrating or discouraging.
+
+However, being wrong is not a failure of science, it is a natural and often valuable part of the process. Remember that the goal of science is not to be right, but to accurately present your findings. Cherry picking being a common practice in science can weaken the trust in research as a whole to the point where even ethical results can feel questionable.
+
+---
+
+## References
+
+Couzin-Frankel, J. (2013). *The power of negative thinking*. *Science, 342*(6154), 68–69. https://doi.org/10.1126/science.342.6154.68  
+
+Greenhalgh, T. (1997). *Papers that summarise other papers (systematic reviews and meta-analyses)*. *BMJ, 315*(7109), 672–675. https://www.bmj.com/content/315/7109/672.full  
+
+*Cherry picking is bad — at least warn us when you do it!* (2011, September 20). *Bad Science*. https://www.badscience.net/2011/09/cherry-picking-is-bad-at-least-warn-us-when-you-do-it/  
+
+*The evidence Aric Sigman ignored*. (2009, February 17). *Bad Science*. https://www.badscience.net/2009/02/the-evidence-aric-sigman-ignored/  
+
+*Devious deception in displaying data: Cherry picking*. (2012, April 3). *Science or Not*. https://scienceornot.net/2012/04/03/devious-deception-in-displaying-data-cherry-picking/  
+
+*Cherry picking data*. (n.d.). *Haverford College PSYCH 2015 Projects*. http://ds-wordpress.haverford.edu/psych2015/projects/chapter/cherry-picking-data/  
+
+*A negative result is positive for science*. (n.d.). *Frontline Genomics*. https://frontlinegenomics.com/a-negative-result-is-positive-for-science/  
+
+Gardner, A. (2026, January 11). *The diseases RFK Jr. says children don’t need to be routinely vaccinated for*. *Politico*. https://www.politico.com/news/2026/01/11/the-diseases-rfk-jr-says-children-dont-need-to-be-routinely-vaccinated-for-00720396
+
